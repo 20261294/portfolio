@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>포트폴리오</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <div class="logo">PORTFOLIO</div>
+        <button class="hamburger" id="hamburger-btn">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="menu" id="menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>안녕하세요, 예비 크리에이티브 디렉터 <span>이소윤</span>입니다.</h1>
+        <a href="#about" class="btn">더 알아보기</a>
+        <div class="scroll-down">↓</div>
+      </section>
+      <section id="about" class="section">
+        <h2>About</h2>
+        <div class="about-box">
+          <img src="./images/roro2.jpg" alt="프로필 사진" class="profile-img" />
+          <div class="about-text">
+            <h6>반려묘 '로로'의 사진</h6>
+            <h3>이소윤</h3>
+            <ul>
+                <li>세화여자고등학교 졸업</li>
+                <li>성신여자대학교 서비스디자인공학과 재학 중</li>
+                <li>발표 동아리 '크레파스' 회원</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Figma</h3>
+            <img src="./images/figma.webp" alt="figma">
+            <p><b>프레젠테이션 자료 생성</b> 및 기초적인 디자인 가능</p>
+          </div>
+          <div class="card">
+            <h3>Photoshop</h3>
+            <img src="images/photoshop.webp" alt="photoshop">
+            <p><b>로고, 사진 보정, gif 생성</b> 등 다양한 디자인 가능</p>
+          </div>
+          <div class="card">
+            <h3>PowerPoint</h3>
+            <img src="images/powerpoint.webp" alt="powerpoint">
+            <p><b>애니메이션 효과</b>, 모핑 스킬 사용 가능</p>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="images/csi.JPG" alt="csi발표" />
+            </div>
+            <div class="swiper-slide">
+              <img src="images/cookie.JPG" alt="가피티" />
+            </div>
+            <div class="swiper-slide">
+              <img src="images/sungshin.JPG" alt="성신" />
+            </div>
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+        <div class="cards project-cards">
+          <article class="card project-card">
+            <img src="images/csi.JPG" alt="csi발표" />
+            <h3>자기소개 발표 기획 및 디자인</h3>
+            <p>다마고치 게임을 컨셉으로 자기소개 발표를 기획하고 실행했어요</p>
+          </article>
+          <article class="card project-card">
+            <img src="images/cookie.JPG" alt="가피티" />
+            <h3>쿠키런: 크럼블 UI 분석</h3>
+            <p>쿠키런: 크럼블의 UI에서 좋은 점과 불편한 점을 분석했어요</p>
+          </article>
+          <article class="card project-card">
+            <img src="images/sungshin.JPG" alt="성신" />
+            <h3>학교 소개 발표 기획 및 디자인</h3>
+            <p>패키지 여행을 컨셉으로 학교를 소개하는 발표를 기획하고 실행했어요</p>
+          </article>
+        </div>
+      </section>
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <div class="contact-info">
+            <p><b>Phone</b> 010-1234-5678</p>
+            <p><b>Email</b> 20261294@sungshin.ac.kr</p>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>© 2026 이소윤. All rights reserved.</p>
+    </footer>
+    <button id="top-btn">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
