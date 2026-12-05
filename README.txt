@@ -16,7 +16,7 @@
 - 구글 폰트(Noto Sans KR): https://fonts.google.com/noto/specimen/Noto+Sans+KR
  
 4. 배포 주소 (가산점)
-- https://kimweb.github.io/portfolio
+- https://20261294.github.io/portfolio/
 
 
 [AI 사용 서약]
